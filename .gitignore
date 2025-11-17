@@ -1,0 +1,60 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# YOLO/ML
+*.pt
+*.pth
+*.onnx
+*.torchscript
+runs/
+*.cache
+labels.cache
+
+# Environment
+.env
+.envrc.local
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Large datasets (optional - uncomment if you don't want to commit datasets)
+# input/old/
+# input/*/train/images/
+# input/*/train/labels/
+# input/*/valid/images/
+# input/*/valid/labels/
+# input/*/test/images/
+# input/*/test/labels/
+
+# Test images
+*.jpg
+*.jpeg
+*.png
+!input/led.v1i.yolov8/**/*.jpg
+!input/led.v1i.yolov8/**/*.jpeg
+!input/led.v1i.yolov8/**/*.png
+

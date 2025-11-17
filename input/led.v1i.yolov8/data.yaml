@@ -1,0 +1,6 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 8
+names: ['breadbord', 'led', 'wire_connector', 'wires', 'capacitor', 'transistor', 'resistor', 'IC']
